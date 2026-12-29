@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 204｜Soft-focus Light-memory Vignette: no longer draws the subject in full but turns its outline, direction, gesture or spatial relationship into one small abstract shape of light — soft-focus projection, blurred silhouette, translucent colour patches and partial afterimages with bloom and halation — some edges fairly clear, others dissolving, bleaching or melting into the background, as if seen through frosted glass, mist or a curtain. Colours are sun-washed pastel haze: one large soft base colour with another cool or warm group seeping in like light, such as powder blue with cream, pale teal with apricot, or soft pink with lilac. The tiny focus sits in vast negative space with a few thin, widely spaced words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-204 or asks for soft-focus, blurred-light, dreamy minimal mood posters from a photo.",
+  "skill_description": "XXD Panel 204｜Misty Afterimage: no longer draws the subject in full but turns its outline, direction, gesture or spatial relationship into one small abstract shape of light — soft-focus projection, blurred silhouette, translucent colour patches and partial afterimages with bloom and halation — some edges fairly clear, others dissolving, bleaching or melting into the background, as if seen through frosted glass, mist or a curtain. Colours are sun-washed pastel haze: one large soft base colour with another cool or warm group seeping in like light, such as powder blue with cream, pale teal with apricot, or soft pink with lilac. The tiny focus sits in vast negative space with a few thin, widely spaced words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-204 or asks for soft-focus, blurred-light, dreamy minimal mood posters from a photo.",
   "short_description": "粉雾小残影·柔焦光晕扩散·雾面硫酸纸：把照片主体化成一小块柔焦的光影和模糊剪影，粉雾配色，极大留白",
   "zh-CN": {
     "name": "粉雾小残影·柔焦光晕扩散·雾面硫酸纸",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Soft-focus Light-memory Vignette",
+    "name": "Misty Afterimage · Soft-Focus Bloom · Matte Tracing Paper",
+    "old_name": "Soft-focus Light-memory Vignette",
+    "open": "Clear people and scenery melt into strong light, like shadows seen through frosted glass. The figures recede to the bottom or one side, while most of the image fills with pale, misty light.",
+    "points": [
+      {
+        "title": "The broom took flight",
+        "text": "In the image with the broom, a person leaps into the air astride it. In the finished piece, the person softens into grey-green and creamy-white haze, while the broom dissolves into a pale yellow glow. It was just someone bouncing around by the roadside with a broom; that soft light gives the leap the look of taking off.",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "Small type gives the shadows a caption",
+        "text": "In the image with the cameras, the two children on the wooden veranda become two grey shadows in the finished piece. The words “Little Photographers” sit on the left, and the little glint in the shadow on the right suddenly looks like a camera lens. The blur turns people into shadows; the small type gives away the answer.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "When beginners try to paint hazy light, they often write “soft-focus blur the whole image”, and everything turns into a dud. Separate the sharp from the soft: make the subject small and off-centre, but keep the outline of the action clear. Let a soft glow spread around it, then bleach a few areas so they melt into the bright, misty ground.",
+    "trick_prompt": "Soft-focus light and shadow, a small subject placed off-centre, the outline of the action fairly clear, a soft glow spreading around the edges with a few areas bleached into the bright mist, use two to four soft colours with high lightness, fine type with loose letter spacing.",
+    "when": "Candid shots with open movement and an easy-to-read outline: running by the sea or leaping into the air. A busy background is fine.",
     "tagline": "Turns a photo's subject into a small patch of soft-focus light, like a memory left by light.",
     "look": "The subject is no longer drawn in full; it becomes a small abstract shape of light made of soft-focus projection, blurred silhouette, translucent colour patches and partial afterimages, keeping only its outline, direction, gesture or spatial relationship. Some edges stay fairly clear while others spread, bleach out or melt into the background, like a shadow seen through frosted glass, mist or a curtain, rather than an even blur everywhere. The colours look washed by sunlight: one large soft base colour with another group of cool or warm light seeping into it, such as powder blue with warm cream, pale teal with apricot, or soft pink with lilac. The focus of light is tiny, surrounded by wide empty space, with a few thin, widely spaced words at the edge of the light or in the whitespace.",
     "traits": [
@@ -63,13 +80,30 @@
     ]
   },
   "ja": {
-    "name": "柔らかな光と記憶の小品",
-    "tagline": "写真の主役を、ソフトフォーカスの光とぼやけたシルエットの小さなかたまりに変え、光が残した記憶のようにします。",
+    "name": "霧の残像・にじむ柔らかな光・マットなトレーシングペーパー",
+    "old_name": "柔らかな光と記憶の小品",
+    "open": "くっきりした人や景色が強い光に溶け込み、すりガラス越しの影のように見えます。人影は下のほうか画面の端に寄せ、画面の大半を淡い霧のような明るい色で満たします。",
+    "points": [
+      {
+        "title": "竹ぼうきまで宙を舞う",
+        "text": "竹ぼうきの絵では、人が竹ぼうきにまたがったまま宙に跳び上がっています。仕上がりでは人の姿が灰緑色と生成り色の柔らかな影になり、竹ぼうきは淡い黄色の明るい霞に溶け込んでいます。道端で竹ぼうきを持って跳ねていただけなのに、この柔らかな光が加わると、飛び立つような姿に見えてきます。",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "小さな文字が影に題を添える",
+        "text": "カメラを構えた絵では、木の縁側に座る2人の子どもが、灰色の影になっています。左には「Little Photographers」（小さな写真家たち）とあり、右の影の手元にある小さな光が、カメラのレンズに見えてきます。人影をぼかし、小さな文字で謎をそっと解いています。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "ぼんやりした光と影を描くとき、初心者は「画面全体をソフトフォーカスでぼかす」と書きがちです。それだと全体がぼやけてしまいます。主役は小さめにして、中心から少し外して配置し、動きの輪郭はわかる程度に残します。まわりは柔らかな光で広げ、一部を白く飛ばして明るい霞の背景になじませます。",
+    "trick_prompt": "柔らかな光と影の画面。主役は小さく、中心からずらして配置する。動きの輪郭は比較的くっきり残し、まわりは柔らかな光で広げ、一部を白く飛ばして明るい霞に溶け込ませる。明度の高い柔らかな色を2〜4色使い、細い文字をゆったりした字間で配置する。",
+    "when": "海辺を走る姿や、宙に跳び上がる瞬間など、動きがのびやかで輪郭を見分けやすいスナップに向いています。背景が雑然としていても大丈夫です。",
+    "tagline": "写真の主役を、柔らかな光とぼやけたシルエットがにじむ小さなひとまとまりに変え、光が残した記憶のように描きます。",
     "look": "主役はもう全体を描かず、ソフトフォーカスの投影、ぼやけたシルエット、光を透かす色面、部分的な残像でできた小さな抽象的な光のかたちになり、輪郭、向き、動き、空間の関係だけが残ります。ある縁は比較的はっきりし、ある部分は広がり、白く飛び、背景に溶け込みます。すりガラスや薄霧、カーテン越しの影のようで、全体を均一にぼかすわけではありません。色は日に洗われたようで、柔らかな地色が大きく広がり、そこに別の寒色や暖色の光がにじみ込みます。粉っぽい青と温かなクリーム、淡い青緑と杏色、柔らかなピンクと淡い紫などです。光の焦点はとても小さく、周りは大きな余白で、細く字間の広い文字を余白や光の縁に数語置きます。",
     "traits": [
-      "ソフトフォーカスの光",
+      "柔らかな光と影",
       "ぼやけたシルエット",
-      "パステルの霞",
+      "淡い霧のような色調",
       "ごく小さな焦点",
       "広大な余白"
     ],
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "부드러운 빛과 기억 소품",
-    "tagline": "사진의 주인공을 소프트 포커스 빛과 흐린 실루엣의 작은 덩어리로 바꿔, 빛이 남긴 기억처럼 만듭니다.",
+    "name": "안개빛 잔상 · 소프트 포커스 확산 · 무광 트레이싱지",
+    "old_name": "부드러운 빛과 기억 소품",
+    "open": "선명한 사람과 풍경이 강한 빛 속으로 스며들어, 젖빛 유리를 사이에 두고 그림자를 보는 듯해요. 사람 그림자는 아래쪽이나 한쪽으로 물러나고, 화면의 대부분은 안개처럼 뽀얗고 밝은 색으로 채워져요.",
+    "points": [
+      {
+        "title": "빗자루까지 날아오른 듯",
+        "text": "대나무 빗자루 그림에서는 인물이 빗자루를 다리 사이에 끼고 공중으로 뛰어올라요. 완성된 그림은 사람을 회녹색과 미색의 부드러운 그림자로 흐리고, 빗자루는 연한 노란빛의 밝은 안개 속으로 스며들어요. 길가에서 빗자루를 들고 마구 뛰었을 뿐인데, 이 부드러운 빛을 만나니 정말 날아오르는 듯해요.",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "가는 글씨가 그림자의 정체를 알려 줘요",
+        "text": "카메라를 든 그림에서는 나무 회랑 위의 아이 둘이 회색 그림자 두 덩이로 바뀌어요. 왼쪽의 작은 글씨에는 'Little Photographers'(꼬마 사진가들)라고 적혀 있고, 오른쪽 그림자 손에 잡힌 작은 빛이 곧 렌즈처럼 보여요. 사람은 그림자로 흐려지고, 작은 글씨가 수수께끼의 답을 짚어 줘요.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "초보자는 흐릿한 빛 그림자를 그릴 때 '화면 전체를 소프트 포커스로 흐리게'라고 쓰기 쉬워요. 그러면 그림을 망치기 쉬워요. 선명함과 흐림을 나눠 보세요. 주인공은 작게 줄여 중심에서 비켜 놓고, 동작의 윤곽은 알아볼 만큼 남겨요. 바깥쪽은 부드러운 빛으로 퍼뜨리고, 일부는 밝은 안개색 바탕에 바래듯 스며들게 해요.",
+    "trick_prompt": "소프트 포커스 효과의 흐릿한 빛 그림, 작게 줄여 중심에서 비켜 놓은 주인공, 비교적 또렷한 동작 윤곽, 바깥쪽으로 퍼지는 부드러운 빛과 밝은 안개에 일부 바랜 듯 스며드는 형태, 명도 높은 부드러운 색 2~4가지, 글자 간격이 넓은 가는 글씨",
+    "when": "동작이 시원하게 펼쳐지고 윤곽을 알아보기 쉬운 순간 포착 사진에 잘 어울려요. 바닷가를 달리는 장면이나 공중으로 뛰어오르는 장면처럼, 배경이 복잡해도 괜찮아요.",
+    "tagline": "사진 속 주인공을 부드럽게 초점이 흐려진 빛과 흐릿한 실루엣의 작은 조각으로 바꿔, 빛이 남긴 기억처럼 표현해요.",
     "look": "주인공은 더 이상 온전히 그려지지 않고 소프트 포커스 투영, 흐린 실루엣, 빛이 비치는 색면, 부분적인 잔상으로 된 작은 추상적 빛의 형태가 되며, 윤곽, 방향, 동작, 공간 관계만 남습니다. 어떤 가장자리는 비교적 분명하고 어떤 부분은 퍼지고 하얗게 바래거나 배경에 녹아들어, 젖빛 유리나 엷은 안개, 커튼 너머의 그림자처럼 보이며 전체를 고르게 흐리지는 않습니다. 색은 햇빛에 씻긴 듯합니다. 부드러운 바탕색이 넓게 깔리고 다른 차가운 색이나 따뜻한 색의 빛이 스며듭니다. 파우더 블루와 따뜻한 크림, 연한 청록과 살구색, 부드러운 분홍과 연보라 같은 조합입니다. 빛의 초점은 아주 작고 둘레는 넓은 여백이며, 가늘고 자간이 넓은 글자 몇 개를 여백이나 빛의 가장자리에 둡니다.",
     "traits": [
-      "소프트 포커스 빛",
-      "흐린 실루엣",
-      "파스텔 안개",
-      "아주 작은 초점",
-      "넓은 여백"
+      "부드러운 초점의 빛",
+      "흐릿한 실루엣",
+      "보얀 안개 색조",
+      "아주 작은 초점 영역",
+      "넓은 네거티브 스페이스"
     ],
     "good": [
       "빛 자체에 이야기가 있는 사진: 창가 역광, 나무 그림자, 해 질 녘 실루엣, 커튼 사이로 든 빛",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "مشهد ذاكرة ضوئية ناعم التركيز",
-    "tagline": "يحوّل عنصر الصورة إلى بقعة صغيرة من ضوء ناعم التركيز وظل ضبابي، كذكرى خلّفها الضوء.",
+    "name": "أثر ضبابي فاتح · هالة ضوئية ناعمة · ورق شفاف مطفي",
+    "old_name": "مشهد ذاكرة ضوئية ناعم التركيز",
+    "open": "تذوب الشخصيات والمناظر الواضحة في ضوء قوي، كأنها ظلال تُرى من وراء زجاج مصنفر. يتراجع الظل إلى الأسفل أو إلى أحد الجوانب، فيما يغمر معظم الصورة ضوء ضبابي فاتح.",
+    "points": [
+      {
+        "title": "حتى مكنسة الخيزران بدت كأنها تطير",
+        "text": "في صورة مكنسة الخيزران، يقفز الشخص في الهواء والمكنسة بين ساقيه. جعلت الصورة النهائية الشخص ظلاً ناعماً بالرمادي المخضر والأبيض العاجي، ودمجت المكنسة في ضباب أصفر فاتح. كانت مجرد قفزة عفوية على جانب الطريق مع مكنسة، لكن هذا الضوء الناعم جعلها تبدو كأنها تستعد للطيران.",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "الكلمات الصغيرة تكمل حكاية الظلال",
+        "text": "في مشهد الكاميرتين، تحوّل الطفلان الجالسان على الشرفة الخشبية إلى ظلّين رماديين. على اليسار عبارة «Little Photographers»، أي «المصوّران الصغيران»، والضوء الصغير في يد الظل على اليمين بدا فوراً كأنه عدسة. ذاب الشخصان في الظلال، وكشفت الكلمات الصغيرة الحل ببساطة.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "حين يرسم المبتدئون ظلالاً ضبابية، كثيراً ما يكتبون «ضبابية ناعمة في الصورة كلها»، فتخرج الصورة كلها مشوشة. يفيد فصل الواضح عن الضبابي: يكون العنصر الرئيسي صغيراً وبعيداً عن المركز، مع إبقاء حدود الحركة واضحة نسبياً. يذيب الضوء الناعم الأطراف، وتُمحى بعض التفاصيل بالضوء حتى تندمج في خلفية الضباب المضيء.",
+    "trick_prompt": "مشهد بإضاءة وظلال ناعمة خارج نطاق التركيز، عنصر رئيسي صغير بعيد عن المركز، محيط الحركة واضح نسبياً، هالة ضوء ناعمة حول الأطراف مع محو موضعي للتفاصيل يندمج في ضباب مضيء، استخدم من 2 إلى 4 ألوان ناعمة عالية السطوع، مع كتابة بخط رفيع وتباعد واسع بين الحروف.",
+    "when": "للقطات العفوية ذات الحركة المنبسطة والحدود الواضحة: الركض على الشاطئ أو القفز في الهواء، حتى لو كانت الخلفية مزدحمة.",
+    "tagline": "يحوّل موضوع الصورة إلى رقعة صغيرة من الضوء الناعم خارج نطاق التركيز، كذكرى تركها الضوء.",
     "look": "لا يُرسم العنصر كاملاً بعد الآن، بل يصبح شكلاً ضوئياً مجرداً صغيراً من إسقاط ناعم التركيز وظل ضبابي وبقع لونية شفافة وآثار باقية جزئية، ولا يبقى إلا حدوده أو اتجاهه أو حركته أو علاقته بالمكان. تبقى بعض الحواف واضحة نسبياً بينما تنتشر أجزاء أخرى أو تبهت أو تذوب في الخلفية، كظل يُرى عبر زجاج مصنفر أو ضباب أو ستارة، لا ضبابية متساوية في كل مكان. تبدو الألوان كأن الشمس غسلتها: لون أساس ناعم واسع تتسرب إليه مجموعة أخرى من الضوء البارد أو الدافئ، مثل الأزرق البودري مع الكريمي الدافئ، أو الفيروزي الفاتح مع المشمشي، أو الوردي الناعم مع الليلكي. بؤرة الضوء صغيرة جداً، يحيط بها فراغ واسع، مع كلمات رفيعة قليلة متباعدة الحروف عند حافة الضوء أو في الفراغ.",
     "traits": [
-      "ضوء ناعم التركيز",
-      "ظل ضبابي",
-      "غشاوة باستيلية",
+      "ضوء ناعم خارج نطاق التركيز",
+      "صورة ظلية ضبابية",
+      "درجات باستيلية ضبابية",
       "بؤرة صغيرة جداً",
-      "فراغ سلبي شاسع"
+      "مساحة سلبية واسعة"
     ],
     "good": [
       "صور يروي فيها الضوء نفسه الحكاية: إضاءة خلفية عند نافذة، ظلال الأشجار، ظل عند الغسق، ضوء عبر ستارة",

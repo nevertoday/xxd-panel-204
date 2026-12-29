@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 204｜Soft-focus Light-memory Vignette
+# XXD Panel 204｜Misty Afterimage · Soft-Focus Bloom · Matte Tracing Paper
 
 **Turns a photo's subject into a small patch of soft-focus light, like a memory left by light.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Clear people and scenery melt into strong light, like shadows seen through frosted glass. The figures recede to the bottom or one side, while most of the image fills with pale, misty light.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-08.png" alt="The broom took flight"><br><strong>The broom took flight</strong><br>In the image with the broom, a person leaps into the air astride it. In the finished piece, the person softens into grey-green and creamy-white haze, while the broom dissolves into a pale yellow glow. It was just someone bouncing around by the roadside with a broom; that soft light gives the leap the look of taking off.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="Small type gives the shadows a caption"><br><strong>Small type gives the shadows a caption</strong><br>In the image with the cameras, the two children on the wooden veranda become two grey shadows in the finished piece. The words “Little Photographers” sit on the left, and the little glint in the shadow on the right suddenly looks like a camera lens. The blur turns people into shadows; the small type gives away the answer.</td>
+  </tr>
+</table>
+
+**Steal this trick:** When beginners try to paint hazy light, they often write “soft-focus blur the whole image”, and everything turns into a dud. Separate the sharp from the soft: make the subject small and off-centre, but keep the outline of the action clear. Let a soft glow spread around it, then bleach a few areas so they melt into the bright, misty ground.
+
+Copy this line:
+
+> Soft-focus light and shadow, a small subject placed off-centre, the outline of the action fairly clear, a soft glow spreading around the edges with a few areas bleached into the bright mist, use two to four soft colours with high lightness, fine type with loose letter spacing.
+
+**When to use it:** Candid shots with open movement and an easy-to-read outline: running by the sea or leaping into the air. A busy background is fine.
+
+**Formerly:** Soft-focus Light-memory Vignette<br>**Keywords:** Soft-focus light · Blurred silhouette · Pastel haze · Tiny focus · Vast negative space
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 204 prompt.
 
-- **What it looks like:** The subject is no longer drawn in full; it becomes a small abstract shape of light made of soft-focus projection, blurred silhouette, translucent colour patches and partial afterimages, keeping only its outline, direction, gesture or spatial relationship. Some edges stay fairly clear while others spread, bleach out or melt into the background, like a shadow seen through frosted glass, mist or a curtain, rather than an even blur everywhere. The colours look washed by sunlight: one large soft base colour with another group of cool or warm light seeping into it, such as powder blue with warm cream, pale teal with apricot, or soft pink with lilac. The focus of light is tiny, surrounded by wide empty space, with a few thin, widely spaced words at the edge of the light or in the whitespace.
-- **Keywords:** Soft-focus light · Blurred silhouette · Pastel haze · Tiny focus · Vast negative space
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
